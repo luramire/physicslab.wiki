@@ -1,3 +1,5 @@
+<img width="859" height="320" alt="image" src="https://github.com/user-attachments/assets/dfcdaf61-3c62-4e2b-b6b6-cb9a81243819" />
+
 ## Sistema de adquisición de datos para los laboratorios de Física de la Universidad de Antioquia.
 
 # Guía de inicio rápido.
