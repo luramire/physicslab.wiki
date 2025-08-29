@@ -18,5 +18,3 @@ Un firmware precargado en la tarjeta Chipkit UNO32/uC32 para facilitar la intera
 Un software para la adquisición de las variables asociadas a los sensores. Este incluye un graficador y un generador de histogramas para visualizar en tiempo real los datos y su distribución estadísitica.
 
 En el momento existen dos versiones del sistema. Por favor diríjase a la documentación según su modelo.
-
-![alt](https://es.wikipedia.org/wiki/Wikipedia:Portada#/media/Archivo:Neil_Armstrong_pose.jpg)
