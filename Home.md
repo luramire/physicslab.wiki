@@ -3,7 +3,7 @@
 ***
 
 
-En este sitio se encuentra la documentación del sistema deadquisición de datos desarrollado por el Intituto de Física de la Universidad de Antioquia para apoyar los cursos de física.
+En este sitio se encuentra la documentación del sistema de adquisición de datos desarrollado por el Intituto de Física de la Universidad de Antioquia para apoyar los cursos de física.
 
 El sistema consta de:
 
@@ -18,3 +18,5 @@ Un firmware precargado en la tarjeta Chipkit UNO32/uC32 para facilitar la intera
 Un software para la adquisición de las variables asociadas a los sensores. Este incluye un graficador y un generador de histogramas para visualizar en tiempo real los datos y su distribución estadísitica.
 
 En el momento existen dos versiones del sistema. Por favor diríjase a la documentación según su modelo.
+
+![alt](https://es.wikipedia.org/wiki/Wikipedia:Portada#/media/Archivo:Neil_Armstrong_pose.jpg)
