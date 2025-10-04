@@ -58,7 +58,7 @@ Luego de escoger la opción para cada puerto, se debe seleccionar el tiempo entr
 
 **_Ejemplo: Midiendo intensidad de luz._**
 
-<img width="754" height="568" alt="image" src="https://github.com/user-attachments/assets/8d8c4ac1-aee3-4fd0-864c-da8ccd1eb93b" />
+<img width="270" height="191" alt="sensor_luz_temp_small" src="https://github.com/user-attachments/assets/b3a97877-8330-4aff-be3b-fe2861901004" />
  
 `Figura 4. Ejemplo de conexión entre los sensores análogos y la tarjeta de adquisición de datos. Puede observarse el 
 sensor de luz conectado al puerto A1 y el sensor de temperatura (termocupla) conectado al puerto SPI. 
@@ -66,7 +66,7 @@ sensor de luz conectado al puerto A1 y el sensor de temperatura (termocupla) con
 
 En la Figura 4 se muestra el sensor de luz AMS104 conectado al puerto A1 usando uno de los cables incluídos. En este caso se ha seleccionado la opción Iluminancia (AMS104) en el programa PhysicsLAB, de modo que en el indicador respectivo, se tendrá el valor de la foto-corriente (μA). Este valor de foto-corriente puede luego ser convertido a iluminancia (lx) empleando la curva de la Figura 5.
 
-<img width="608" height="431" alt="sensor_luz_temp" src="https://github.com/user-attachments/assets/f6600d14-3080-46f0-b630-2cae771663a5" />
+
 
 `Figura 5.  Curva reportada en la hoja de datos del sensor que relaciona la fotocorriente con la iluminancia para el caso de dos iluminantes: una lámpara fluorescente y el estándar “CIE A”.`
 
