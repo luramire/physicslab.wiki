@@ -52,6 +52,9 @@ Para escoger entre estos tres tipos de dato, por favor selecciona la opción des
 
 Luego de escoger la opción para cada puerto, se debe seleccionar el tiempo entre datos, es decir, el tiempo que transcurre entre dos mediciones consecutivas (ver Figura 3).
 
+<img width="540" height="178" alt="PhysicsLAB_seleccion_sensor_small" src="https://github.com/user-attachments/assets/d7594215-1ec5-4c87-b9f7-ff34c6a12485" />
+
+Figura 3. Selección del tipo de dato en cada puerto y del tiempo entre medidas consecutivas. Se muestra además el botón de calibración del cero, que al presionarse, resta el valor de voltaje actual a todos los valores de voltaje que siguen.
 
 _Ejemplo: Midiendo intensidad de luz._
 
