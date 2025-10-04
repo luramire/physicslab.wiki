@@ -5,20 +5,22 @@
 # Guía de inicio rápido.
 Por: Luis Felipe Ramírez. 2025
 
-1. Conecte el sistema al computador a través del cable USB incluído como se muestra en la Figura 1.
+### CONFIGURACIÓN INICIAL
+
+**1.** Conecte el sistema al computador a través del cable USB incluído como se muestra en la Figura 1.
 
 <img width="397" height="400" alt="image" src="https://github.com/user-attachments/assets/cd1da0fa-7dd1-4026-a2e2-5985885c93ec" />
 
-Figura 1. Sistema de adquisición de datos. Puertos accesibles al usuario.
+`Figura 1. Sistema de adquisición de datos. Puertos accesibles al usuario.`
 
-2. Descargue y descomprima la carpeta con el software PhysicsLAB:
-https://sourceforge.net/projects/physicslab/files/PHYSICSLAB_V1_0.zip/download
+**2.** Descargue y descomprima la carpeta con el software PhysicsLAB:
+https://sourceforge.net/projects/physicslab/files/PHYSICSLAB_V1_0.zip
 
-3. Ejecute el archivo PhysicsLab_V1_0.exe que se encuentra en la carpeta descargada en el punto anterior.
+**3.** Ejecute el archivo PhysicsLab_V1_0.exe que se encuentra en la carpeta descargada en el punto anterior.
 
-4. Seleccione el puerto asociado al sistema de adquisición de datos y haga clic en el botón "CONECTAR". Aproximadamente 5 segundos después, este botón pasará a llamarse "DESCONECTAR", confirmando así la conexión exitosa con el sistema de adquisición de datos. Ver Figura 2.
+**4.** Seleccione el puerto asociado al sistema de adquisición de datos y haga clic en el botón "CONECTAR". Aproximadamente 5 segundos después, este botón pasará a llamarse "DESCONECTAR", confirmando así la conexión exitosa con el sistema de adquisición de datos. Ver Figura 2.
 
-5. El software PhysicsLAB contiene las funciones "Sensores analógicos", "Sensores SPI", "Fotocompuertas" y "Salidas digitales" que se acceden desde las pestañas superiores. Asímismo, en las pestañas inferiores se pueden escoger tres tipos de visualización de los datos (ver Figura 2):
+**5.** El software PhysicsLAB contiene las funciones "Sensores analógicos", "Sensores SPI", "Fotocompuertas" y "Salidas digitales" que se acceden desde las pestañas superiores. Asímismo, en las pestañas inferiores se pueden escoger tres tipos de visualización de los datos (ver Figura 2):
 
 * Gráfica: Muestra gráficamente y en tiempo real la serie de datos provenientes de los sensores.
 * Histograma: Muestra gráficamente y en tiempo real el histograma de frecuencias de la serie de datos proveniente de los sensores.
@@ -26,7 +28,7 @@ https://sourceforge.net/projects/physicslab/files/PHYSICSLAB_V1_0.zip/download
 
 <img width="541" height="365" alt="PhysicsLAB_puerto_small" src="https://github.com/user-attachments/assets/e2d6f582-8305-442f-b128-104ce811d06d" />
 
-Figura 2. Software PhysicsLAB desarrollado específicamente por el autor para el sistema de adquisición de datos. Se muestra el proceso de conexión y las pestañas con las distintas funciones y opcines de visualización.
+`Figura 2. Software PhysicsLAB desarrollado específicamente por el autor para el sistema de adquisición de datos. Se muestra el proceso de conexión y las pestañas con las distintas funciones y opcines de visualización.`
 
 A continuación se muestran los tipos de mediciones que se pueden hacer con los distintos sensores que integran el sistema de adquisición de datos.
 
