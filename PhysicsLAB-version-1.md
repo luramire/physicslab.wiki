@@ -1,11 +1,11 @@
 <img width="859" height="320" alt="image" src="https://github.com/user-attachments/assets/dfcdaf61-3c62-4e2b-b6b6-cb9a81243819" />
 
-## Sistema de adquisición de datos para los laboratorios de Física de la Universidad de Antioquia.
+# Sistema de adquisición de datos para los laboratorios de Física de la Universidad de Antioquia.
 
-# Guía de inicio rápido.
+**Guía de inicio rápido.**
 Por: Luis Felipe Ramírez. 2025
 
-### CONFIGURACIÓN INICIAL
+## CONFIGURACIÓN INICIAL
 
 **1.** Conecte el sistema al computador a través del cable USB incluído como se muestra en la Figura 1.
 
@@ -33,9 +33,9 @@ https://sourceforge.net/projects/physicslab/files/PHYSICSLAB_V1_0.zip
 A continuación se muestran los tipos de mediciones que se pueden hacer con los distintos sensores que integran el sistema de adquisición de datos.
 
 
-### DESCRIPCIÓN DE LAS FUNCIONES.
+## DESCRIPCIÓN DE LAS FUNCIONES.
 
-**1.** **Sensores analógicos en los puertos AN0, AN1, AN2 y AN3**
+### 1. Sensores analógicos en los puertos AN0, AN1, AN2 y AN3
 
 Los sensores analógicos entregan un voltaje entre 0 y 3.3 V relacionado con la variable física a medir. A su vez este voltaje es digitalizado por el ADC interno de cada puerto analógico del sistema de adquisición de datos. El ADC interno es de 10 bits y genera un número N que está relacionado con la variable física como se muestra en la Tabla 1.
 
@@ -54,9 +54,9 @@ Luego de escoger la opción para cada puerto, se debe seleccionar el tiempo entr
 
 <img width="540" height="178" alt="PhysicsLAB_seleccion_sensor_small" src="https://github.com/user-attachments/assets/d7594215-1ec5-4c87-b9f7-ff34c6a12485" />
 
-Figura 3. Selección del tipo de dato en cada puerto y del tiempo entre medidas consecutivas. Se muestra además el botón de calibración del cero, que al presionarse, resta el valor de voltaje actual a todos los valores de voltaje que siguen.
+`Figura 3. Selección del tipo de dato en cada puerto y del tiempo entre medidas consecutivas. Se muestra además el botón de calibración del cero, que al presionarse, resta el valor de voltaje actual a todos los valores de voltaje que siguen.`
 
-_Ejemplo: Midiendo intensidad de luz._
+**_Ejemplo: Midiendo intensidad de luz._**
 
 <img width="754" height="568" alt="image" src="https://github.com/user-attachments/assets/8d8c4ac1-aee3-4fd0-864c-da8ccd1eb93b" />
  
