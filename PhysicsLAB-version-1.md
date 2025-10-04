@@ -70,7 +70,7 @@ En la Figura 4 se muestra el sensor de luz AMS104 conectado al puerto A1 usando 
 
 `Figura 5.  Curva reportada en la hoja de datos del sensor que relaciona la fotocorriente con la iluminancia para el caso de dos iluminantes: una lámpara fluorescente y el estándar “CIE A”.`
 
-**2.** **Sensores SPI**
+### 2. Sensores SPI.
 
 El sensor de temperatura solo debe ser conectado al puerto marcado como SPI. En este caso el 
 sistema arroja la temperatura en grados centígrados, pudiéndose medir temperaturas entre 0°C y 
@@ -82,7 +82,7 @@ sistema arroja la temperatura en grados centígrados, pudiéndose medir temperat
 
 
 
-### 2. Tiempo de oscuridad para el sensor reflectivo conectado al puerto D7.
+### 3. Tiempo de oscuridad para el sensor reflectivo conectado al puerto D7.
 
 Cuando el sensor reflectivo es conectado al puerto D7 (ver figura 4), el sistema arroja el tiempo 
 (us) que dura una interrupción del haz. Esta función es muy útil para la medida de velocidades.
