@@ -18,13 +18,15 @@ https://sourceforge.net/projects/physicslab/files/PHYSICSLAB_V1_0.zip/download
 
 4. Seleccione el puerto asociado al sistema de adquisición de datos y haga clic en el botón "CONECTAR". Aproximadamente 5 segundos después este botón pasa a llamarse "DESCONECTAR", confirmando asó la conexión exitosa con el sistema de adquisición de datos. Ver Figura 2.
 
-5. El software PhysicsLAB contiene las funciones "Sensores analógicos", "Sensores SPI", "Fotocompuertas" y "Salidas digitales" que se acceden desde las pestañas superiores. Asímismo, en las pestañas inferires se puede escoger tres tipos de visualización de los datos (ver Figura 2):
+5. El software PhysicsLAB contiene las funciones "Sensores analógicos", "Sensores SPI", "Fotocompuertas" y "Salidas digitales" que se acceden desde las pestañas superiores. Asímismo, en las pestañas inferiores se pueden escoger tres tipos de visualización de los datos (ver Figura 2):
 
 * Gráfica: Muestra gráficamente en tiempo real la serie de datos provenientes de los sensores.
 * Histograma: Muestra gráficamente en tiempo real el histograma de frecuencias de la serie de datos proveniente de los sensores.
 * Consola: Muestra en texto plano la información sin procesar proveniente del sistema de adquisición de datos.
 
 <img width="541" height="365" alt="PhysicsLAB_puerto_small" src="https://github.com/user-attachments/assets/e2d6f582-8305-442f-b128-104ce811d06d" />
+
+Figura 2. Software PhysicsLAB desarrollado específicamente por el autor para el sistema de adquisición de datos. Se muestra el proceso de conexión y las pestañas con las distintas funciones y opcines de visualización.
 
 A continuación se muestran los tipos de mediciones que se pueden hacer con los distintos sensores que integran el sistema de adquisición de datos.
 
