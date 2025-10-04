@@ -50,7 +50,7 @@ Cuando las tarjetas de sensores analógicos se conectan a los puertos AN0, AN1, 
 
 Para escoger entre estos tres tipos de dato, por favor selecciona la opción deseada en cada puerto como se muestra en la Figura 3.
 
-Luego de escoger la opción para cada puerto, se debe seleccionar el tiempo entre datos, es decir, el tiempo que transcurre entre dos mediciones consecutivas (ver Figura 3).
+Luego de escoger la opción para cada puerto, se debe seleccionar el tiempo entre datos, es decir, el tiempo que transcurre entre dos mediciones consecutivas (ver Figura 3). Finalmente haces clic en el botón INICIAR para comenzar el registro de los datos.
 
 <img width="540" height="178" alt="PhysicsLAB_seleccion_sensor_small" src="https://github.com/user-attachments/assets/d7594215-1ec5-4c87-b9f7-ff34c6a12485" />
 
@@ -66,7 +66,7 @@ sensor de luz conectado al puerto A1 y el sensor de temperatura (termocupla) con
 
 En la Figura 4 se muestra el sensor de luz AMS104 conectado al puerto A1 usando uno de los cables incluídos. En este caso se ha seleccionado la opción Iluminancia (AMS104) en el programa PhysicsLAB, de modo que en el indicador respectivo, se tendrá el valor de la foto-corriente (μA). Este valor de foto-corriente puede luego ser convertido a iluminancia (lx) empleando la curva de la Figura 5.
 
-<img width="646" height="619" alt="image" src="https://github.com/user-attachments/assets/11a81819-dd18-473d-99d6-ef744a5fc752" />
+<img width="608" height="431" alt="sensor_luz_temp" src="https://github.com/user-attachments/assets/f6600d14-3080-46f0-b630-2cae771663a5" />
 
 `Figura 5.  Curva reportada en la hoja de datos del sensor que relaciona la fotocorriente con la iluminancia para el caso de dos iluminantes: una lámpara fluorescente y el estándar “CIE A”.`
 
