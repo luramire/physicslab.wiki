@@ -20,8 +20,8 @@ https://sourceforge.net/projects/physicslab/files/PHYSICSLAB_V1_0.zip/download
 
 5. El software PhysicsLAB contiene las funciones "Sensores analógicos", "Sensores SPI", "Fotocompuertas" y "Salidas digitales" que se acceden desde las pestañas superiores. Asímismo, en las pestañas inferiores se pueden escoger tres tipos de visualización de los datos (ver Figura 2):
 
-* Gráfica: Muestra gráficamente en tiempo real la serie de datos provenientes de los sensores.
-* Histograma: Muestra gráficamente en tiempo real el histograma de frecuencias de la serie de datos proveniente de los sensores.
+* Gráfica: Muestra gráficamente y en tiempo real la serie de datos provenientes de los sensores.
+* Histograma: Muestra gráficamente y en tiempo real el histograma de frecuencias de la serie de datos proveniente de los sensores.
 * Consola: Muestra en texto plano la información sin procesar proveniente del sistema de adquisición de datos.
 
 <img width="541" height="365" alt="PhysicsLAB_puerto_small" src="https://github.com/user-attachments/assets/e2d6f582-8305-442f-b128-104ce811d06d" />
