@@ -3,42 +3,30 @@
 ## Sistema de adquisición de datos para los laboratorios de Física de la Universidad de Antioquia.
 
 # Guía de inicio rápido.
-Por: Luis Felipe Ramírez.
+Por: Luis Felipe Ramírez. 2025
 
-1. Antes de conectar el sistema al computador, por favor instale los siguientes programas:
-
-* Drivers: [text](url) 
-* Visualizador (HyperSerialPort2): http://www.hyperserialport.com/ccount/click.php?id=1
-
-2. Conecte el sistema al computador a través de un cable USB y al adaptador de voltaje 
-incluido (ver figura 1), ejecute el software HyperSerialPort instalado en el punto anterior y 
-configúrelo haciendo clic en el botón “Properties”:
- 
-Los parámetros de configuración son los siguientes: 
-* Select port to connect: Generalmente es aquel diferente a COM1. 
-* Bits per second: 115200 
-* Data bits: 8 (valor por defecto) 
-* Parity: None (valor por defecto) 
-* Stop bits: 1 (valor por defecto) 
-* Flow Control: None 
-
-2. En el software HyperSerialPort podrá visualizar un menú con cuatro opciones de medida 
-(ver sección: “Descripción de las funciones”). Siga las instrucciones en pantalla para 
-comenzar la medición deseada. Si no observa el menú ingrese la tecla “m” o revise la 
-configuración.
-
-4. Una vez terminada la toma de los datos, estos pueden ser seleccionados y copiados en una 
-hoja de cálculo para su posterior análisis.
-
-5. Cuando se muestre nuevamente el menú principal, puede ir de nuevo al paso 3 para 
-comenzar otra medida. Puede serle útil limpiar la pantalla del HyperSerialPort con el botón 
-“Clear screen”:
-
+1. Conecte el sistema al computador a través del cable USB incluído como se muestra en la Figura 1.
 
 <img width="397" height="400" alt="image" src="https://github.com/user-attachments/assets/cd1da0fa-7dd1-4026-a2e2-5985885c93ec" />
 
 Figura 1. Sistema de adquisición de datos. Puertos accesibles al usuario. En el puerto 12V DC conecte el adaptador de 
 voltaje incluido.
+
+2. Descargue y descomprima la carpeta con el software PhysicsLAB:
+https://sourceforge.net/projects/physicslab/files/PHYSICSLAB_V1_0.zip/download
+
+3. Ejecute el archivo PhysicsLab_V1_0.exe que se encuentra en la carpeta descargada en el punto anterior.
+
+4. Seleccione el puerto asociado al sistema de adquisición de datos y haga clic en el botón "CONECTAR". Aproximadamente 5 segundos después este botón pasa a llamarse "DESCONECTAR", confirmando asó la conexión exitosa con el sistema de adquisición de datos.
+
+5. El software PhysicsLAB contiene las funciones "Sensores analógicos", "Sensores SPI", "Fotocompuertas" y "Salidas digitales" que se acceden desde las pestañas superiores. Asímismo, en las pestañas inferires se puede escoger tres tipos de visualización de los datos:
+
+* Gráfica: Muestra gráficamente en tiempo real la serie de datos provenientes de los sensores.
+* Histograma: Muestra gráficamente en tiempo real el histograma de frecuencias de la serie de datos proveniente de los sensores.
+* Consola: Muestra en texto plano la información sin procesar proveniente del sistema de adquisición de datos.
+
+A continuación se muestran los tipos de mediciones que se pueden hacer con los distintos sensores que integran el sistema de adquisición de datos.
+
 
  
 # DESCRIPCIÓN DE LAS FUNCIONES.
