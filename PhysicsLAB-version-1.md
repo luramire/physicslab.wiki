@@ -9,7 +9,8 @@ Por: Luis Felipe Ramírez. 2025
 
 **1.** Conecte el sistema al computador a través del cable USB incluído como se muestra en la Figura 1.
 
-<img width="397" height="400" alt="image" src="https://github.com/user-attachments/assets/cd1da0fa-7dd1-4026-a2e2-5985885c93ec" />
+<img width="541" height="226" alt="dibujo_tarjeta_rojo" src="https://github.com/user-attachments/assets/05bf4b40-0588-4e5b-91f0-ded895d31b78" />
+
 
 `Figura 1. Sistema de adquisición de datos. Puertos accesibles al usuario. En el puerto USB se conecta el cable USB-mini que vincula el sistema con un computador.`
 
@@ -61,12 +62,12 @@ Luego de escoger la opción para cada puerto, se debe seleccionar el tiempo entr
 <img width="270" height="191" alt="sensor_luz_temp_small" src="https://github.com/user-attachments/assets/b3a97877-8330-4aff-be3b-fe2861901004" />
  
 `Figura 4. Ejemplo de conexión entre los sensores análogos y la tarjeta de adquisición de datos. Puede observarse el 
-sensor de luz conectado al puerto A1 y el sensor de temperatura (termocupla) conectado al puerto SPI. 
-3`
+sensor de luz conectado al puerto A1 y el sensor de temperatura (termocupla) conectado al puerto SPI.`
 
 En la Figura 4 se muestra el sensor de luz AMS104 conectado al puerto A1 usando uno de los cables incluídos. En este caso se ha seleccionado la opción Iluminancia (AMS104) en el programa PhysicsLAB, de modo que en el indicador respectivo, se tendrá el valor de la foto-corriente (μA). Este valor de foto-corriente puede luego ser convertido a iluminancia (lx) empleando la curva de la Figura 5.
 
 
+![curva_cal_luz](https://github.com/user-attachments/assets/f7b00401-0506-40fb-a4f7-0b2eb3761377)
 
 `Figura 5.  Curva reportada en la hoja de datos del sensor que relaciona la fotocorriente con la iluminancia para el caso de dos iluminantes: una lámpara fluorescente y el estándar “CIE A”.`
 
