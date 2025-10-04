@@ -16,7 +16,7 @@ https://sourceforge.net/projects/physicslab/files/PHYSICSLAB_V1_0.zip/download
 
 3. Ejecute el archivo PhysicsLab_V1_0.exe que se encuentra en la carpeta descargada en el punto anterior.
 
-4. Seleccione el puerto asociado al sistema de adquisición de datos y haga clic en el botón "CONECTAR". Aproximadamente 5 segundos después este botón pasa a llamarse "DESCONECTAR", confirmando asó la conexión exitosa con el sistema de adquisición de datos. Ver Figura 2.
+4. Seleccione el puerto asociado al sistema de adquisición de datos y haga clic en el botón "CONECTAR". Aproximadamente 5 segundos después, este botón pasará a llamarse "DESCONECTAR", confirmando así la conexión exitosa con el sistema de adquisición de datos. Ver Figura 2.
 
 5. El software PhysicsLAB contiene las funciones "Sensores analógicos", "Sensores SPI", "Fotocompuertas" y "Salidas digitales" que se acceden desde las pestañas superiores. Asímismo, en las pestañas inferiores se pueden escoger tres tipos de visualización de los datos (ver Figura 2):
 
