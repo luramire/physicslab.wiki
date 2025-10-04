@@ -11,7 +11,7 @@ Por: Luis Felipe Ramírez. 2025
 
 <img width="397" height="400" alt="image" src="https://github.com/user-attachments/assets/cd1da0fa-7dd1-4026-a2e2-5985885c93ec" />
 
-`Figura 1. Sistema de adquisición de datos. Puertos accesibles al usuario.`
+`Figura 1. Sistema de adquisición de datos. Puertos accesibles al usuario. En el puerto USB se conecta el cable USB-mini que vincula el sistema con un computador.`
 
 **2.** Descargue y descomprima la carpeta con el software PhysicsLAB:
 https://sourceforge.net/projects/physicslab/files/PHYSICSLAB_V1_0.zip
@@ -33,39 +33,51 @@ https://sourceforge.net/projects/physicslab/files/PHYSICSLAB_V1_0.zip
 A continuación se muestran los tipos de mediciones que se pueden hacer con los distintos sensores que integran el sistema de adquisición de datos.
 
 
-# DESCRIPCIÓN DE LAS FUNCIONES.
+### DESCRIPCIÓN DE LAS FUNCIONES.
 
-### 1. Sensores análogos en AN0, AN1, AN2, AN3 y SPI (termocupla)
+**1.** **Sensores analógicos en los puertos AN0, AN1, AN2 y AN3**
 
-Cuando las tarjetas de sensores análogos se conectan a los puertos AN0, AN1, AN2 ó AN3 (ver 
-figura 2), el sistema arroja para cada puerto un número entero N entre 0 y 1023 que está 
-relacionado con la variable física asociada al sensor correspondiente. Antes de comenzar la 
-medida, se le pide al usuario escoger el tiempo entre datos, es decir, el tiempo que transcurre 
-entre dos mediciones consecutivas. 
-El factor de conversión entre la variable física y el dato arrojado por el sistema está dado en la 
-siguiente tabla:
+Los sensores analógicos entregan un voltaje entre 0 y 3.3 V relacionado con la variable física a medir. A su vez este voltaje es digitalizado por el ADC interno de cada puerto analógico del sistema de adquisición de datos. El ADC interno es de 10 bits y genera un número N que está relacionado con la variable física como se muestra en la Tabla 1.
 
 <img width="944" height="251" alt="image" src="https://github.com/user-attachments/assets/e4e34e1c-c947-45e0-937d-a69f3c06d9c9" />
 
-Cuando se usa el sensor de luz, puede calcularse la iluminancia (lx) a partir de la fotocorriente, 
-empleando la curva de la figura 3.
+`Tabla 1. Relación entre la variable física de cada sensor y el número N de 10 bits arrojado por el ADC interno del sistema de adquisición de datos. Basado en las hojas de datos del sensor. Para más información, favor buscar en la hoja de datos respectiva.`
+
+Cuando las tarjetas de sensores analógicos se conectan a los puertos AN0, AN1, AN2 ó AN3 (ver Figura 1), el programa PhysicsLAB nos puede arrojar tres tipos de datos:
+* El valor de 10 bits arrojado por el ADC interno del puerto.
+* El voltaje de salida del sensor.
+* El valor de la variable física asociada al sensor.
+
+Para escoger entre estos tres tipos de dato, por favor selecciona la opción deseada en cada puerto como se muestra en la Figura 3.
+
+Luego de escoger la opción para cada puerto, se debe seleccionar el tiempo entre datos, es decir, el tiempo que transcurre entre dos mediciones consecutivas (ver Figura 3).
+
+
+_Ejemplo_
+
+<img width="754" height="568" alt="image" src="https://github.com/user-attachments/assets/8d8c4ac1-aee3-4fd0-864c-da8ccd1eb93b" />
+ 
+`Figura 4. Ejemplo de conexión entre los sensores análogos y la tarjeta de adquisición de datos. Puede observarse el 
+sensor de luz conectado al puerto A1 y el sensor de temperatura (termocupla) conectado al puerto SPI. 
+3`
+
+En la Figura 4 se muestra el sensor de luz AMS104 conectado al puerto A1 usando uno de los cables incluídos. En este caso se ha seleccionado la opción Iluminancia (AMS104) en el programa PhysicsLAB, de modo que en el indicador respectivo, se tendrá el valor de la foto-corriente (μA). Este valor de foto-corriente puede luego ser convertido a iluminancia (lx) empleando la curva de la Figura 5.
+
+<img width="646" height="619" alt="image" src="https://github.com/user-attachments/assets/11a81819-dd18-473d-99d6-ef744a5fc752" />
+
+`Figura 5.  Curva reportada en la hoja de datos del sensor que relaciona la fotocorriente con la iluminancia para el caso de dos iluminantes: una lámpara fluorescente y el estándar “CIE A”.`
+
+**1.** **Sensores SPI**
 
 El sensor de temperatura solo debe ser conectado al puerto marcado como SPI. En este caso el 
 sistema arroja la temperatura en grados centígrados, pudiéndose medir temperaturas entre 0°C y 
 1024°C con una resolución de 0.25°C.
 
 
-<img width="754" height="568" alt="image" src="https://github.com/user-attachments/assets/8d8c4ac1-aee3-4fd0-864c-da8ccd1eb93b" />
- 
-Figura 2. Ejemplo de conexión entre los sensores análogos y la tarjeta de adquisición de datos. Puede observarse el 
-sensor de luz conectado al puerto A1 y el sensor de temperatura (termocupla) conectado al puerto SPI. 
-3Basado en las hojas de datos del sensor. Para más información, favor buscar en la hoja de datos respectiva.
 
 
-<img width="646" height="619" alt="image" src="https://github.com/user-attachments/assets/11a81819-dd18-473d-99d6-ef744a5fc752" />
 
-Figura 3.  Curva reportada en la hoja de datos del sensor que relaciona la fotocorriente con la iluminancia para el caso 
-de dos iluminantes: una lámpara fluorescente y el estándar “CIE A”.
+
 
 ### 2. Tiempo de oscuridad para el sensor reflectivo conectado al puerto D7.
 
