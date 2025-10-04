@@ -9,8 +9,7 @@ Por: Luis Felipe Ramírez. 2025
 
 **1.** Conecte el sistema al computador a través del cable USB incluído como se muestra en la Figura 1.
 
-<img width="541" height="226" alt="dibujo_tarjeta_rojo" src="https://github.com/user-attachments/assets/05bf4b40-0588-4e5b-91f0-ded895d31b78" />
-
+<img width="814" height="228" alt="dibujo_tarjeta_rojo" src="https://github.com/user-attachments/assets/97ea1bb3-511e-4a99-84ad-d1b39a85c03a" />
 
 `Figura 1. Sistema de adquisición de datos. Puertos accesibles al usuario. En el puerto USB se conecta el cable USB-mini que vincula el sistema con un computador.`
 
