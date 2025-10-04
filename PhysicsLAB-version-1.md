@@ -53,7 +53,7 @@ Para escoger entre estos tres tipos de dato, por favor selecciona la opción des
 Luego de escoger la opción para cada puerto, se debe seleccionar el tiempo entre datos, es decir, el tiempo que transcurre entre dos mediciones consecutivas (ver Figura 3).
 
 
-_Ejemplo_
+_Ejemplo: Midiendo intensidad de luz._
 
 <img width="754" height="568" alt="image" src="https://github.com/user-attachments/assets/8d8c4ac1-aee3-4fd0-864c-da8ccd1eb93b" />
  
@@ -67,7 +67,7 @@ En la Figura 4 se muestra el sensor de luz AMS104 conectado al puerto A1 usando 
 
 `Figura 5.  Curva reportada en la hoja de datos del sensor que relaciona la fotocorriente con la iluminancia para el caso de dos iluminantes: una lámpara fluorescente y el estándar “CIE A”.`
 
-**1.** **Sensores SPI**
+**2.** **Sensores SPI**
 
 El sensor de temperatura solo debe ser conectado al puerto marcado como SPI. En este caso el 
 sistema arroja la temperatura en grados centígrados, pudiéndose medir temperaturas entre 0°C y 
