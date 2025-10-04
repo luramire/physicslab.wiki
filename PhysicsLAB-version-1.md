@@ -9,26 +9,26 @@ Por: Luis Felipe Ramírez. 2025
 
 <img width="397" height="400" alt="image" src="https://github.com/user-attachments/assets/cd1da0fa-7dd1-4026-a2e2-5985885c93ec" />
 
-Figura 1. Sistema de adquisición de datos. Puertos accesibles al usuario. En el puerto 12V DC conecte el adaptador de 
-voltaje incluido.
+Figura 1. Sistema de adquisición de datos. Puertos accesibles al usuario.
 
 2. Descargue y descomprima la carpeta con el software PhysicsLAB:
 https://sourceforge.net/projects/physicslab/files/PHYSICSLAB_V1_0.zip/download
 
 3. Ejecute el archivo PhysicsLab_V1_0.exe que se encuentra en la carpeta descargada en el punto anterior.
 
-4. Seleccione el puerto asociado al sistema de adquisición de datos y haga clic en el botón "CONECTAR". Aproximadamente 5 segundos después este botón pasa a llamarse "DESCONECTAR", confirmando asó la conexión exitosa con el sistema de adquisición de datos.
+4. Seleccione el puerto asociado al sistema de adquisición de datos y haga clic en el botón "CONECTAR". Aproximadamente 5 segundos después este botón pasa a llamarse "DESCONECTAR", confirmando asó la conexión exitosa con el sistema de adquisición de datos. Ver Figura 2.
 
-5. El software PhysicsLAB contiene las funciones "Sensores analógicos", "Sensores SPI", "Fotocompuertas" y "Salidas digitales" que se acceden desde las pestañas superiores. Asímismo, en las pestañas inferires se puede escoger tres tipos de visualización de los datos:
+5. El software PhysicsLAB contiene las funciones "Sensores analógicos", "Sensores SPI", "Fotocompuertas" y "Salidas digitales" que se acceden desde las pestañas superiores. Asímismo, en las pestañas inferires se puede escoger tres tipos de visualización de los datos (ver Figura 2):
 
 * Gráfica: Muestra gráficamente en tiempo real la serie de datos provenientes de los sensores.
 * Histograma: Muestra gráficamente en tiempo real el histograma de frecuencias de la serie de datos proveniente de los sensores.
 * Consola: Muestra en texto plano la información sin procesar proveniente del sistema de adquisición de datos.
 
+<img width="541" height="365" alt="PhysicsLAB_puerto_small" src="https://github.com/user-attachments/assets/e2d6f582-8305-442f-b128-104ce811d06d" />
+
 A continuación se muestran los tipos de mediciones que se pueden hacer con los distintos sensores que integran el sistema de adquisición de datos.
 
 
- 
 # DESCRIPCIÓN DE LAS FUNCIONES.
 
 ### 1. Sensores análogos en AN0, AN1, AN2, AN3 y SPI (termocupla)
