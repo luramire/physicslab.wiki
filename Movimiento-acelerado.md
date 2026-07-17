@@ -8,7 +8,7 @@ Usando dos fotocompuertas conectadas al PhysicsLAB, puedes medir la velocidad fi
 
 <img width="384" height="256" alt="image" src="https://github.com/user-attachments/assets/4948892a-6316-4bd4-a234-b07c2aa72fa1" />
 
-Configura tu sistema PhysicsLAB para medir la diferencia de tiempo $\DElat t$ entre las fotocompuertas (photogates en la figura) y calcula así la velocidad media $v$ al final del recorrido:
+Configura tu sistema PhysicsLAB para medir la diferencia de tiempo $\Delta t$ entre las fotocompuertas (photogates en la figura) y calcula así la velocidad media $v$ al final del recorrido:
 
 $$v = \frac{d}{\Delta t}$$,
 
