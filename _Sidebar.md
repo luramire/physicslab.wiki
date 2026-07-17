@@ -2,5 +2,5 @@
   * [[Movimiento acelerado]]
   * [[Subpage Title 2]]
 
-* [[Guía del usuario]]
+* Guías del usuario
   * [[PhysicsLAB version 1]]
