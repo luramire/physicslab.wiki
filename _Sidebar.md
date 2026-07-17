@@ -1,7 +1,7 @@
-* Guías del usuario
+* **Guías del usuario**
   * [[PhysicsLAB version 1]]
 
-* [[Prácticas de Laboratorio]]
+* **Prácticas de Laboratorio**
   * [[Movimiento acelerado]]
   * [[Movimiento oscilatorio]]
   * [[Propagación de la luz]]
