@@ -3,3 +3,4 @@
   * [[Subpage Title 2]]
 
 * [[Guía del usuario]]
+  * [[PhysicsLAB version 1]]
