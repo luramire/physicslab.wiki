@@ -1,9 +1,11 @@
 **Pregunta base:**
-Qué diferencia hay entre el movimiento de un bloque, una esfera o un cilindro que se desliza o rueda por un plano inclinado?
+
+Qué diferencia hay entre el movimiento de un objeto que se desliza o rueda por un plano inclinado?
 
 Para responder a esta pregunta debes analizar la relación entre la energía potencial inicial y la energía cinética final del cuerpo en cuestión.
 
 **Cómo hacerlo?**
+
 Usando dos fotocompuertas conectadas al PhysicsLAB, puedes medir la velocidad final del cuerpo y así comparar ambas energías:
 
 <img width="384" height="256" alt="image" src="https://github.com/user-attachments/assets/4948892a-6316-4bd4-a234-b07c2aa72fa1" />
