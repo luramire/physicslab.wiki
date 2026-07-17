@@ -3,5 +3,8 @@
 
 * [[Prácticas de Laboratorio]]
   * [[Movimiento acelerado]]
-  * [[Subpage Title 2]]
+  * [[Movimiento oscilatorio]]
+  * [[Propagación de la luz]]
+  * [[Origen del campo magnético]]
+  * [[Gas ideal]]
 
