@@ -19,4 +19,4 @@ El sistema consta de:
 
 * [Videos explicativos](https://youtube.com/playlist?list=PLfCJvwiqGUu5Rkm71quR8r0w-gdt_jX48&si=-0VGHp3Y4Qqrotv9])
 
-En el momento existen dos versiones del sistema. Por favor diríjase a la documentación según su modelo.
+En el momento existen dos versiones del sistema. Por favor diríjase al manual según su modelo.
