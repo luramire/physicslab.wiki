@@ -18,7 +18,7 @@ Ahora, dependiendo del objeto que se haya desplazado por el plano inclinado, pue
 
 **Fluctuaciones estadísticas**
 
-Cuando mides una variable física una y otra vez es posible que te encuentras con diferencias entre los datos. Esto obedece a fluctuaciones estadísticas que son parte de la física a estudiar. Para modelar estas fluctuaciones debes medir múltiples veces (30 o más) la velocidad final y construir un histograma de frecuencias. ¿Qué forma esperas que tenga este histograma? ¿Por qué?
+Cuando mides una variable física una y otra vez es posible que encuentres diferencias entre los datos. Esto obedece a fluctuaciones estadísticas que son parte de la física a estudiar. Para modelar estas fluctuaciones debes medir múltiples veces (30 o más) la velocidad final y construir un histograma de frecuencias. ¿Qué forma esperas que tenga este histograma? ¿Por qué?
 
 Aquí tienes un vistazo de cómo se podría ver cuando lo hagas:
 
